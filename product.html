@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Product Details | Root &amp; Spice</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+
+            <span class="brand-mark">R</span>
+
+            <span>
+                root<span class="amp">&amp;</span>spice
+                <small>HOMEMADE GOODNESS</small>
+            </span>
+
+        </a>
+
+        <button
+            class="menu-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+            type="button"
+        >
+            ☰
+        </button>
+
+        <nav class="main-nav">
+
+            <a href="index.html">Home</a>
+            <a class="active" href="products.html">Our Products</a>
+            <a href="index.html#about">Our Story</a>
+            <a href="index.html#contact">Contact</a>
+
+        </nav>
+
+        
+    <a class="header-cart" href="cart.html" aria-label="Shopping cart">
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="25"
+            height="25"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+
+        <span class="cart-count" id="cart-count" hidden>0</span>
+    </a>
+
+
+    </header>
+
+
+    <!-- Product Details -->
+    <main class="section detail-section">
+
+        <a class="back-link" href="products.html">
+            ← Back to products
+        </a>
+
+        <div
+            id="product-detail"
+            class="detail-layout"
+        ></div>
+
+
+        <!-- Related Products -->
+        <section class="related-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    A LITTLE MORE TO LOVE
+                </span>
+
+                <h2>You may also like.</h2>
+
+            </div>
+
+            <div
+                class="product-grid"
+                id="related-products"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a class="brand footer-brand" href="index.html">
+
+            <span class="brand-mark">R</span>
+
+            <span>
+                root<span class="amp">&amp;</span>spice
+                <small>HOMEMADE GOODNESS</small>
+            </span>
+
+        </a>
+
+        <span>
+            Good food, made with love.
+            © <span id="year"></span> Root &amp; Spice.
+        </span>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+        </div>
+
+    </footer>
+
+
+    <!-- Scripts -->
+    <script src="assets/app.js"></script>
+
+    <script>
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
